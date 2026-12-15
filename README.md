@@ -1,16 +1,3 @@
-# Introduction to Git and GitHub
+# mcino-Introduction-to-Git-and-GitHub
 
-## Simple Interest Calculator
-
-A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
-
-```
-Input:
-   p, principal amount
-   t, time period in years
-   r, annual rate of interest
-Output
-   simple interest = p*t*r
-```
-
-_© 2022 XYZ, Inc._
+This repository is part of the IBM Introduction to Git and GitHub course final project. It contains open-source project governance files (`LICENSE`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`) and a Bash script (`simple-interest.sh`) to calculate simple interest from user inputs.
